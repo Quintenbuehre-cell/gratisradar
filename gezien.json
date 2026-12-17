@@ -1,16 +1,16 @@
 {
  "_dag": {
-  "bekeken": 102,
+  "bekeken": 103,
   "bijna": [],
   "datum": "2026-12-17",
   "fouten": 2,
   "gemeld": 11,
-  "gratis": 53,
+  "gratis": 54,
   "redenen": {
-   "geen van je categorieën": 39,
+   "geen van je categorieën": 40,
    "woord uit 'nooit tonen'": 3
   },
-  "rondes": 152,
+  "rondes": 153,
   "verstuurd": false
  },
  "m1386695808": 1797062375,
@@ -4257,5 +4257,6 @@
  "m2477956399": 1797506715,
  "m2477959066": 1797507027,
  "m2477959147": 1797507027,
- "m2477959184": 1797507040
+ "m2477959184": 1797507040,
+ "m2477960196": 1797507372
 }
